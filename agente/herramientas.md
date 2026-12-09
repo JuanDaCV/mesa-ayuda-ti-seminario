@@ -1,6 +1,6 @@
 # Agente clasificador
 
-- **Dónde vive:** nodo AI Agent de n8n, con el modelo Gemini 2.5 Flash (temperatura 0.1).
+- **Dónde vive:** nodo AI Agent de n8n, con el modelo Gemini 3.5 Flash Lite (temperatura 0.1).
 - **Prompt del sistema:** `prompt_sistema.md`.
 - **Salida:** JSON con esquema fijo, validado por el nodo "Esquema JSON fijo" (Structured Output Parser).
 
