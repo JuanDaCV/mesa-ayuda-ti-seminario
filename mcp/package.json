@@ -1,0 +1,17 @@
+{
+  "name": "mcp-mesa-ayuda-ti",
+  "version": "1.0.0",
+  "description": "Servidor MCP de la mesa de ayuda de TI de Logística Pacífico (proyecto académico)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "inspector": "npx @modelcontextprotocol/inspector node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^17.2.0",
+    "zod": "^3.25.0"
+  }
+}

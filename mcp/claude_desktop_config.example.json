@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mesa-ayuda-ti": {
+      "command": "node",
+      "args": ["C:\\Users\\juand\\Desktop\\TareaFinal\\mesa-ayuda-ti\\mcp\\src\\index.js"]
+    }
+  }
+}
